@@ -1,2 +1,2 @@
-# UselessStar | Mati Sagredo
+# Mati Sagredo
 si
